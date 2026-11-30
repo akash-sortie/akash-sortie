@@ -14,7 +14,7 @@ Interested in computer vision, anomaly detection, edge AI and agentic systems.
 - **Edge & Data:** NVIDIA Jetson, ESP32, PostgreSQL, MySQL
 
 ### Featured Projects
-- 🛰️ **[AVID, Satellite Deck Inspection](https://github.com/akash-sortie/Satellite_deck_inspection)**: CAD-to-image mapping, glare suppression and unsupervised defect flagging, with a PyQt6 dashboard.
+- **[AVID, Satellite Deck Inspection](https://github.com/akash-sortie/Satellite_deck_inspection)**: CAD-to-image mapping, glare suppression and unsupervised defect flagging, with a PyQt6 dashboard.
 - **[ECU Anomaly Detection](https://github.com/akash-sortie/Ecu-hil-anomaly-detection)**: LSTM autoencoder with leak-checked, validation-only thresholds, served through FastAPI + Grafana (replayed telemetry, injected faults).
 - **[AgriFusion AI](https://github.com/akash-sortie/Mixed-crop-ai)**: multi-input crop yield and disease prediction on Jetson + ESP32.
 
