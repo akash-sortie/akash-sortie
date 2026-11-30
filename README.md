@@ -8,8 +8,7 @@ Interested in computer vision, anomaly detection, edge AI and agentic systems.
 ### 🛠️ Tech Stack
 - **Languages:** Python, C++, SQL
 - **ML / DL:** PyTorch, Keras, scikit-learn, ONNX
-- **Computer Vision:** OpenCV, homography & RANSAC, distortion correction, defect detection
-- **Anomaly Detection:** LSTM autoencoders, Isolation Forest, PCA reconstruction error
+- **Computer Vision:** OpenCV, homography, distortion correction, defect detection
 - **MLOps & Serving:** FastAPI, Docker Compose, MLflow, InfluxDB, Grafana
 - **Edge & Data:** NVIDIA Jetson, ESP32, PostgreSQL, MySQL
 
